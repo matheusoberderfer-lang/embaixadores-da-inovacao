@@ -242,6 +242,7 @@ details p { margin: 8px 0 0; color: var(--fg); white-space: pre-line; }
 .abas .wrap { display: flex; flex-wrap: wrap; gap: 0 4px; overflow: visible; }
 html, body { overflow-x: clip; }
 .aba { border: 0; background: none; color: var(--muted); padding: 14px 14px; font-weight: 500; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; text-decoration: none; }
+@media (min-width: 900px) { .aba { padding-inline: clamp(7px, .8vw, 14px); } }
 .aba:hover { color: var(--fg); }
 .aba-ext { margin-left: auto; color: var(--verde-forte); }
 .aba[aria-current="page"] { color: var(--verde-forte); border-bottom-color: var(--verde); }
@@ -376,7 +377,14 @@ html, body { overflow-x: clip; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
-/* área do embaixador, feed, ranking, editais, gestão */
+table.ranking th.num, table.ranking td.num { text-align: center; }
+table.ranking th:first-child, table.ranking td:first-child { text-align: center; width: 3.2em; }
+.segmentos { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+.segmentos button { border: 0; background: none; padding: 8px 14px; cursor: pointer; color: var(--fg); }
+.segmentos button[aria-selected="true"] { background: var(--verde); color: #04130a; font-weight: 600; }
+table.ranking td small { display: block; color: var(--muted); font-size: 12.5px; }
+@media (max-width: 640px) { table.ranking th, table.ranking td { padding-inline: 4px; } table.ranking th { white-space: normal; font-size: 10px; letter-spacing: 0; } table.ranking th:first-child, table.ranking td:first-child { width: 2em; } .ranking .band:not(.band-mini) { width: 30px; height: 20px; } }
+/* feed, ranking, editais */
 .aba[hidden] { display: none !important; }
 .aba-sair { background: none; border: 0; cursor: pointer; color: var(--muted); }
 .check { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; margin: 4px 14px 4px 0; cursor: pointer; }
@@ -419,6 +427,7 @@ html, body { overflow-x: clip; }
   <section class="wrap perfil" id="perfil" aria-live="polite"></section>
   </div>
   <section class="wrap pag" id="v-feed" hidden></section>
+  <section class="wrap pag" id="v-ranking" hidden></section>
   <section class="wrap pag" id="v-editais" hidden></section>
   <section class="wrap pag" id="v-programacao" hidden></section>
   <section class="wrap pag" id="v-embaixadores" hidden></section>
@@ -438,7 +447,7 @@ html, body { overflow-x: clip; }
   var CATEGORIAS = ['Demografia', 'Economia (PIB e setores)', 'Mercado de trabalho', 'Empresas', 'Desenvolvimento humano', 'Educação e talentos', 'Inovação', 'Infraestrutura', 'Finanças públicas'];
   var STATUS = { ATIVO: 'Ativo', EM_ATIVACAO: 'Em ativação', PLANEJADO: 'Planejado' };
   var TIPOS = { CAPACITACAO: 'Capacitação', EVENTO: 'Evento', VISITA: 'Visita', WORKSHOP: 'Workshop', MARATONA: 'Maratona', ARTICULACAO: 'Articulação', RECONHECIMENTO: 'Reconhecimento' };
-  var ABAS = [['mapa', 'Mapa e municípios'], ['feed', 'Feed'], ['editais', 'Editais'], ['embaixadores', 'Embaixadores'], ['programacao', 'Programação 2027'], ['materiais', 'Materiais e capacitações'], ['contato', 'Fale com o Pollen']];
+  var ABAS = [['mapa', 'Mapa e municípios'], ['feed', 'Feed'], ['ranking', 'Ranking'], ['editais', 'Editais'], ['embaixadores', 'Embaixadores'], ['programacao', 'Programação 2027'], ['materiais', 'Materiais e capacitações'], ['contato', 'Fale com o Pollen']];
   var ANTIGAS = { capacitacoes: 'materiais', acoes: 'feed', whatsapp: 'contato' }; // links já divulgados de abas que foram unidas
   var TIPOS_LEI = { LEI: 'Lei', LEI_COMPLEMENTAR: 'Lei complementar', DECRETO: 'Decreto', PROJETO: 'Projeto de lei', POLITICA: 'Política' };
 
@@ -1100,6 +1109,94 @@ html, body { overflow-x: clip; }
     }));
   }
 
+  // --- Ranking ---
+  // Notícias do Pollen (noticias.json): 1 ponto para cada município citado; o embaixador pontua por selo (+1) e quando é citado pelo nome (+2).
+  function temporada(iso) { var d = iso || hojeISO(); return d.slice(0, 4) + '-T' + (Math.floor((+d.slice(5, 7) - 1) / 3) + 1); }
+  function nomeTemporada(t) { return t.slice(6) + 'º trimestre de ' + t.slice(0, 4); }
+  function rankingDe(por, temp) {
+    var g = {}, t = temporada();
+    // todos os embaixadores e municípios aparecem, mesmo sem pontos
+    Object.keys(estado.dados.perfis).forEach(function (c) {
+      var p = estado.dados.perfis[c], m = p.municipio, es = p.embaixadores || [], as = m.desAssociacao || 'Sem associação';
+      if (por === 'municipio') g[c] = { chave: m.codMunicipio, nome: m.nomMunicipio, sub: m.desAssociacao || '', score: 0, noticias: 0, embaixadores: es.length };
+      else if (por === 'associacao') { g[as] = g[as] || { chave: as, nome: as, score: 0, noticias: 0, embaixadores: 0 }; g[as].embaixadores += es.length; }
+      else es.forEach(function (e) { var s = selosDe(e).length; g[e.codEmbaixador] = { chave: e.codEmbaixador, nome: e.nomEmbaixador, sub: m.nomMunicipio, mun: m.codMunicipio, foto: e.desUrlFoto, emb: e, score: s, selos: s, citacoes: 0 }; });
+    });
+    (estado.noticias || []).forEach(function (n) {
+      if (temp !== 'geral' && temporada(n.data) !== t) return;
+      if (por === 'embaixador') { (n.embaixadores || []).forEach(function (c) { if (g[c]) { g[c].score += 2; g[c].citacoes++; } }); return; }
+      var alvos = {}; // cada município ou associação conta uma vez por notícia
+      (n.municipios || []).forEach(function (c) { var p = estado.dados.perfis[c]; if (p) alvos[por === 'municipio' ? c : p.municipio.desAssociacao || 'Sem associação'] = 1; });
+      Object.keys(alvos).forEach(function (k) { g[k].score++; g[k].noticias++; });
+    });
+    return Object.keys(g).map(function (k) { return g[k]; }).sort(function (a, b) { return b.score - a.score || a.nome.localeCompare(b.nome); });
+  }
+  // Bandeiras publicadas em bandeiras/<IBGE>.png; para as demais, as iniciais (sem pedir um arquivo que não existe)
+  var BANDEIRAS = '4200556,4201653,4204103,4204202,4204350,4205431,4206652,4207700,4207759,4208955,4209458,4209854,4211876,4212106,4212908,4213153,4213401,4215695,4217303,4217550,4218756,4218855,4219507,4219705';
+  function bandeira(cod, mini) {
+    var w = el('span', { class: mini ? 'band band-mini' : 'band' }), iniciais = function () { w.textContent = nomeMun(cod).split(/\s+/).filter(function (s) { return s.length > 2; }).map(function (s) { return s[0]; }).join('').slice(0, 2).toUpperCase(); };
+    w.title = 'Bandeira de ' + nomeMun(cod);
+    if (BANDEIRAS.indexOf(String(cod)) === -1) { iniciais(); return w; }
+    var im = el('img', { src: 'bandeiras/' + cod + '.png', alt: '', loading: 'lazy' });
+    im.addEventListener('error', function () { im.remove(); iniciais(); });
+    w.appendChild(im); return w;
+  }
+  function paginaRanking() {
+    var box = document.getElementById('v-ranking'); box.textContent = '';
+    box.appendChild(el('h2', { text: 'Ranking de impacto' }));
+    box.appendChild(el('p', { class: 'intro', text: 'Ranking dos embaixadores, municípios e associações. Veja abaixo como cada ponto é calculado. A temporada vira a cada trimestre.' }));
+    var rub = [
+      ['Notícia do Pollen no município', '1 ponto', 'Só para o município e a associação (não conta no ranking de embaixadores)'],
+      ['Notícia do Pollen que cita o embaixador pelo nome', '2 pontos', 'Para o embaixador citado'],
+      ['Selo: cargo público', '1 ponto', 'Executivo, Legislativo ou órgão estadual/federal'],
+      ['Selo: inovação e tecnologia', '1 ponto', 'Posição ligada a inovação, tecnologia, startups, incubação ou propriedade intelectual'],
+      ['Selo: liderança comunitária', '1 ponto', 'Startup Weekend, JCI, Lions, Rotary, associações empresariais, núcleos e cooperativas'],
+      ['Selo: educação e pesquisa', '1 ponto', 'Professor(a), pesquisador(a) ou atuação em instituição de ensino'],
+      ['Selo: empreendedor(a)', '1 ponto', 'Sócio(a) ou fundador(a) de empresa ou negócio próprio'],
+      ['Municípios', 'Média per capita', 'Ações ÷ população × 10 mil habitantes'],
+      ['Associações', 'Média por embaixador', 'Ações ÷ número de embaixadores']
+    ];
+    box.appendChild(el('details', { class: 'rubrica' }, [el('summary', { text: 'Rubrica de pontuação' }), el('div', { class: 'tabela' }, [el('table', {}, [el('thead', {}, [el('tr', {}, ['Critério', 'Pontos', 'Como conta'].map(function (h) { return el('th', { text: h }); }))]), el('tbody', {}, rub.map(function (r) { return el('tr', {}, r.map(function (c) { return el('td', { text: c }); })); }))])])]));
+    var f = { por: 'embaixador', temp: 'temporada' }, cont = el('div');
+    var seg = el('div', { class: 'segmentos', role: 'tablist' });
+    [['embaixador', 'Embaixadores'], ['municipio', 'Municípios'], ['associacao', 'Associações']].forEach(function (o) {
+      var b = el('button', { type: 'button', role: 'tab', 'aria-selected': String(o[0] === f.por), text: o[1] });
+      b.addEventListener('click', function () { f.por = o[0]; seg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-selected', String(x === b)); }); desenhar(); }); seg.appendChild(b);
+    });
+    var temp = select(nomeTemporada(temporada()) + ' (temporada atual)', [['geral', 'Geral (todas as temporadas)']], function (v) { f.temp = v || 'temporada'; desenhar(); });
+    box.appendChild(el('div', { class: 'filtros' }, [seg, temp])); box.appendChild(cont);
+    function desenhar() {
+      cont.textContent = '';
+      var l = rankingDe(f.por, f.temp), coletivo = f.por !== 'embaixador';
+      // municípios: média per capita = ações ÷ população × 10 mil hab.; associações: ações ÷ embaixadores
+      if (coletivo) {
+        l.forEach(function (r) {
+          r.total = r.noticias;
+          if (f.por === 'municipio') { var pm = perfilMunicipio(r.chave); r.pop = pm && pm.pop; r.media = r.pop ? Math.round(r.total / r.pop * 10000 * 100) / 100 : 0; }
+          else r.media = Math.round(r.total / Math.max(1, r.embaixadores) * 100) / 100;
+        });
+        l.sort(function (a, b) { return b.media - a.media || b.total - a.total || String(a.nome).localeCompare(String(b.nome)); });
+      }
+      if (!l.length) { cont.appendChild(el('div', { class: 'vazio', text: 'Nenhum dado para este filtro.' })); return; }
+      if (!l.some(function (r) { return r.score > 0; })) cont.appendChild(el('p', { class: 'nota', text: 'A temporada ' + nomeTemporada(temporada()) + ' ainda não tem pontos. Veja o ranking geral.' }));
+      var t = el('table', { class: 'ranking' }, [el('thead', {}, [el('tr', {}, ['#', f.por === 'embaixador' ? 'Embaixador(a)' : f.por === 'municipio' ? 'Município' : 'Associação'].concat(coletivo ? ['Embaixadores', 'Ações', f.por === 'municipio' ? 'Média por 10 mil hab.' : 'Média por embaixador'] : ['Pontuação']).map(function (h, i) { return el('th', { text: h, class: i > 1 ? 'num' : '' }); }))])]), tb = el('tbody');
+      l.forEach(function (r, i) {
+        var av = null;
+        if (f.por === 'municipio') av = bandeira(r.chave);
+        else if (f.por === 'embaixador') { av = el('span', { class: 'rk-av' }); var src = fotoOk(r.foto); if (src) { var im = el('img', { src: src, alt: '', loading: 'lazy' }); im.addEventListener('error', function () { im.remove(); av.innerHTML = SILHUETA; }); av.appendChild(im); } else av.innerHTML = SILHUETA; }
+        var sub;
+        if (f.por === 'embaixador') sub = el('small', {}, [r.mun ? bandeira(r.mun, true) : null, document.createTextNode(r.sub || '')]);
+        else sub = f.por === 'municipio' && r.sub ? el('small', { text: r.sub }) : null;
+        var nome = el('div', { class: 'rk-nome' }, [av, el('div', {}, [el('b', { text: r.nome || '' }), sub, f.por === 'embaixador' && r.emb ? tagsSelos(r.emb) : null])]);
+        tb.appendChild(el('tr', {}, [el('td', { text: r.score > 0 && i < 3 ? ['🥇', '🥈', '🥉'][i] : (i + 1) + 'º' }), el('td', {}, [nome])].concat(coletivo
+          ? [el('td', { class: 'num', text: String(r.embaixadores) }), el('td', { class: 'num', text: String(r.total), title: r.total + ' notícias do Pollen' }), el('td', { class: 'num', text: r.media.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }), title: f.por === 'municipio' ? (r.pop ? r.total + ' ações ÷ ' + num(r.pop) + ' habitantes × 10 mil' : 'População não informada') : r.total + ' ações ÷ ' + Math.max(1, r.embaixadores) + ' embaixador(es)' })]
+          : [el('td', { class: 'num', text: String(r.score), title: r.citacoes + ' citações nominais (+2 cada) · ' + r.selos + ' selos (+1 cada)' })])));
+      });
+      t.appendChild(tb); cont.appendChild(el('div', { class: 'tabela' }, [t]));
+    }
+    desenhar(); estado.redesenharRanking = desenhar;
+  }
+
   // --- Editais ---
   function perfilMunicipio(cod) {
     var p = estado.dados.perfis[cod]; if (!p) return null;
@@ -1166,7 +1263,7 @@ html, body { overflow-x: clip; }
   }
   function carregarExtras() {
     fetch('programacao.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) { estado.programacao = j; paginaProgramacao(); }).catch(function () { estado.programacao = { itens: [] }; });
-    fetch('noticias.json').then(function (r) { return r.json(); }).then(function (j) { estado.noticias = (j && j.itens) || []; estado.redesenharFeed(); }).catch(function () { estado.noticias = []; });
+    fetch('noticias.json').then(function (r) { return r.json(); }).then(function (j) { estado.noticias = (j && j.itens) || []; estado.redesenharFeed(); estado.redesenharRanking(); }).catch(function () { estado.noticias = []; });
     carregarMapa();
   }
   function inicio(dados, pub) {
@@ -1174,7 +1271,7 @@ html, body { overflow-x: clip; }
     Object.keys(dados.perfis).forEach(function (c) { var p = dados.perfis[c]; p.embaixadores = (pub.embaixadores || {})[c] || []; p.acoes = (pub.acoesPerfil || {})[c] || []; });
     ['acoes', 'capacitacoes', 'materiais', 'obsPollen', 'editais'].forEach(function (k) { dados[k] = pub[k]; });
     dados.publicadoEm = pub.atualizadoEm;
-    totais(); lista(); abas(); paginaEmbaixadores(); paginaMateriais(); paginaContato(); paginaEditais(); paginaFeed(); aba(); carregarExtras();
+    totais(); lista(); abas(); paginaEmbaixadores(); paginaMateriais(); paginaContato(); paginaEditais(); paginaFeed(); paginaRanking(); aba(); carregarExtras();
     try { localStorage.removeItem('emb-sessao'); sessionStorage.removeItem('emb-sessao'); } catch (e) { } // sessão da versão com login
     var rod = document.getElementById('rodape');
     rod.appendChild(el('div', { class: 'cols' }, [
