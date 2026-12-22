@@ -1,0 +1,777 @@
+{
+ "ano": 2027,
+ "atualizadoEm": "2026-12-22",
+ "fontes": [
+  "Agenda do Pollen 2027 (planilhas mensais de reservas, Drive)",
+  "Controle de Eventos do Pollen (Drive)",
+  "Planejamento Startup Weekend SC (aba Agenda 2027, Drive)",
+  "Planejamento Embaixadores da Inovação – Pollen Parque 2027 (Drive)",
+  "Plano de Ação 2026-2027 – Programa Embaixadores da Inovação (Drive)",
+  "Eventos Unochapecó (eventos.unochapeco.edu.br)",
+  "Cronograma de atividades do Pollen 2027",
+  "Sites e notícias dos organizadores (eventos da região)"
+ ],
+ "itens": [
+  {
+   "id": "p-swcunhapora-2027",
+   "tipo": "EVENTO",
+   "desTitulo": "Techstars Startup Weekend Cunha Porã",
+   "desDescricao": "Maratona de 54 horas para criar startups, com vertical AgroVet. Organização da comunidade Startup Weekend com apoio do Pollen e dos embaixadores.",
+   "datInicio": "2027-03-26",
+   "datFim": "2027-03-28",
+   "desLocal": "PULSE – Centro de Inovação de Cunha Porã",
+   "municipios": [
+    "Cunha Porã"
+   ],
+   "desOrganizador": "Startup Weekend SC",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Planejamento Startup Weekend SC – Agenda 2027"
+  },
+  {
+   "id": "p-emads-2027",
+   "tipo": "EVENTO",
+   "desTitulo": "VI EMADS – Encontro sobre Meio Ambiente e Dinâmicas Socioambientais",
+   "desDescricao": "Seminário sobre biotecnologia e biodiversidade: perspectivas, desafios e tendências para o século XXI, com pesquisadores do Instituto Butantan, USP, UFSC, UCS, UFG e UNRN/CONICET. Público previsto: 400 pessoas.",
+   "datInicio": "2027-09-22",
+   "datFim": "2027-09-24",
+   "desLocal": "Pollen Parque – Auditório, Ático e Hall",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Unochapecó",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Agenda do Pollen 2027 e Controle de Eventos"
+  },
+  {
+   "id": "p-appcc-2027",
+   "tipo": "CURSO",
+   "desTitulo": "APPCC e Gestão da Qualidade em Laticínios: da Análise de Riscos à Gestão de Dados",
+   "desDescricao": "Curso da Unochapecó sobre segurança de alimentos e gestão da qualidade na indústria de laticínios.",
+   "datInicio": "2027-02-11",
+   "datFim": "2027-04-17",
+   "desLocal": "Unochapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Unochapecó",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://eventos.unochapeco.edu.br/appccegestaodequalidade20271",
+   "desFonte": "Eventos Unochapecó"
+  },
+  {
+   "id": "p-slo-evento-abr",
+   "tipo": "EVENTO",
+   "desTitulo": "2º evento de inovação do Centro de Inovação de São Lourenço do Oeste",
+   "desDescricao": "Segunda edição do evento de inovação do ITI-SLO, depois da Inova Week de outubro de 2026.",
+   "datInicio": "2027-04-01",
+   "datFim": "2027-04-30",
+   "desPeriodo": "Abril de 2027 (data a definir)",
+   "desLocal": "Centro de Inovação de São Lourenço do Oeste (Campus Uno SLO)",
+   "municipios": [
+    "São Lourenço do Oeste"
+   ],
+   "desOrganizador": "ITI-SLO com apoio do Pollen",
+   "desStatus": "PREVISTO",
+   "desFonte": "Plano de Ação 2026-2027"
+  },
+  {
+   "id": "p-slo-evento-out",
+   "tipo": "EVENTO",
+   "desTitulo": "3º evento de inovação do Centro de Inovação de São Lourenço do Oeste",
+   "desDescricao": "Terceira edição do evento de inovação do ITI-SLO.",
+   "datInicio": "2027-10-01",
+   "datFim": "2027-10-31",
+   "desPeriodo": "Outubro de 2027 (data a definir)",
+   "desLocal": "Centro de Inovação de São Lourenço do Oeste (Campus Uno SLO)",
+   "municipios": [
+    "São Lourenço do Oeste"
+   ],
+   "desOrganizador": "ITI-SLO com apoio do Pollen",
+   "desStatus": "PREVISTO",
+   "desFonte": "Plano de Ação 2026-2027"
+  },
+  {
+   "id": "p-innovation-camp-pinhalzinho",
+   "tipo": "EVENTO",
+   "desTitulo": "Innovation Camp em Pinhalzinho",
+   "desDescricao": "Imersão para gerar a primeira carteira de projetos de pré-incubação do centro de inovação de Pinhalzinho (mínimo de 3 projetos).",
+   "datInicio": "2027-01-01",
+   "datFim": "2027-06-30",
+   "desPeriodo": "1º semestre de 2027",
+   "desLocal": "Pinhalzinho",
+   "municipios": [
+    "Pinhalzinho"
+   ],
+   "desOrganizador": "INCTECh e Programa Embaixadores",
+   "desStatus": "PREVISTO",
+   "desFonte": "Plano de Ação 2026-2027"
+  },
+  {
+   "id": "p-circuito-amosc",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Circuito de Palestras de Inovação AMOSC",
+   "desDescricao": "Uma palestra de inovação em cada um dos 20 municípios da AMOSC, com os embaixadores como anfitriões locais. Temas: cultura de inovação e retenção de talentos, captação de recursos e editais, inovação no comércio e vendas online, IA na gestão pública e marco legal municipal de inovação. Meta: mais de 600 participantes.",
+   "datInicio": "2027-03-01",
+   "datFim": "2027-11-30",
+   "desPeriodo": "Março a novembro de 2027",
+   "desLocal": "Municípios da AMOSC",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque e AMOSC",
+   "desStatus": "PREVISTO",
+   "desFonte": "Planejamento 2027 e Plano de Ação 2026-2027"
+  },
+  {
+   "id": "p-start-mais",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Start+ nas escolas",
+   "desDescricao": "Programa de empreendedorismo e inovação para estudantes, com equipes de Palmitos, Saudades, Cunha Porã, São Lourenço do Oeste e Pinhalzinho. Meta: 150 estudantes atendidos.",
+   "datInicio": "2027-03-01",
+   "datFim": "2027-11-30",
+   "desPeriodo": "Ao longo de 2027 (até novembro)",
+   "desLocal": "Escolas dos municípios participantes",
+   "municipios": [
+    "Palmitos",
+    "Saudades",
+    "Cunha Porã",
+    "São Lourenço do Oeste",
+    "Pinhalzinho"
+   ],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Planejamento 2027"
+  },
+  {
+   "id": "p-pre-incubacao",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Pré-incubação nos municípios",
+   "desDescricao": "Apresentação do processo de pré-incubação do Pollen e chamada local de ideias e negócios em Cunha Porã, Pinhalzinho e São Lourenço do Oeste. Sessões de apresentação até junho; inscrições até setembro; encaminhamentos até dezembro.",
+   "datInicio": "2027-02-01",
+   "datFim": "2027-12-31",
+   "desPeriodo": "Fevereiro a dezembro de 2027",
+   "desLocal": "Cunha Porã, Pinhalzinho e São Lourenço do Oeste",
+   "municipios": [
+    "Cunha Porã",
+    "Pinhalzinho",
+    "São Lourenço do Oeste"
+   ],
+   "desOrganizador": "INCTECh – Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Planejamento 2027"
+  },
+  {
+   "id": "p-ativacao-palmitos-saudades",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Ativação de Palmitos e Saudades",
+   "desDescricao": "Duas palestras por município (Start+ em escola e inovação no circuito AMOSC) até setembro, e visitas de uma escola e de uma associação empresarial de cada município ao Pollen Parque até novembro.",
+   "datInicio": "2027-03-01",
+   "datFim": "2027-11-30",
+   "desPeriodo": "Março a novembro de 2027",
+   "desLocal": "Palmitos, Saudades e Pollen Parque",
+   "municipios": [
+    "Palmitos",
+    "Saudades"
+   ],
+   "desOrganizador": "Programa Embaixadores da Inovação",
+   "desStatus": "PREVISTO",
+   "desFonte": "Planejamento 2027"
+  },
+  {
+   "id": "p-slo-visitas-palestras",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Visitas escolares e palestras empresariais em São Lourenço do Oeste",
+   "desDescricao": "Calendário do Centro de Inovação de SLO com 8 visitas escolares (240 alunos) e 8 palestras empresariais no formato startup + setor do Pollen.",
+   "datInicio": "2027-02-01",
+   "datFim": "2027-12-31",
+   "desPeriodo": "Ao longo de 2027",
+   "desLocal": "São Lourenço do Oeste",
+   "municipios": [
+    "São Lourenço do Oeste"
+   ],
+   "desOrganizador": "ITI-SLO e Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Plano de Ação 2026-2027"
+  },
+  {
+   "id": "p-cunhapora-inovacao-aberta",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Desafios de inovação aberta em Cunha Porã",
+   "desDescricao": "Desafios lançados com as empresas âncora locais (Avioeste, Marlex, Auriverde/Realtà, H2J) para conectar startups e soluções às demandas da indústria.",
+   "datInicio": "2027-01-01",
+   "datFim": "2027-06-30",
+   "desPeriodo": "1º semestre de 2027",
+   "desLocal": "Cunha Porã – PULSE",
+   "municipios": [
+    "Cunha Porã"
+   ],
+   "desOrganizador": "NITT – Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Plano de Ação 2026-2027"
+  },
+  {
+   "id": "p-encontros-rede",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Encontros online da rede de embaixadores",
+   "desDescricao": "Encontro bimestral on-line para troca de práticas entre municípios e acompanhamento das ações, além de oficinas práticas via EPPS e envio mensal de oportunidades de eventos e editais.",
+   "datInicio": "2027-02-01",
+   "datFim": "2027-12-31",
+   "desPeriodo": "A cada dois meses em 2027",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Programa Embaixadores da Inovação",
+   "desStatus": "PREVISTO",
+   "desFonte": "Plano de Ação 2026-2027 e Planejamento 2027"
+  },
+  {
+   "id": "p-trilha-formacao",
+   "tipo": "PROGRAMA",
+   "desTitulo": "Trilha de formação on-line",
+   "desDescricao": "Seis módulos ministrados pelos setores do Pollen (Observatório, INCTECh, NITT e EPPS), abertos a servidores e lideranças dos municípios da rede.",
+   "datInicio": "2027-03-01",
+   "datFim": "2027-11-30",
+   "desPeriodo": "2027",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Plano de Ação 2026-2027"
+  },
+  {
+   "id": "p-edital-tecnova",
+   "tipo": "EDITAL",
+   "desTitulo": "Divulgação do edital Tecnova",
+   "desDescricao": "Apresentação on-line do edital para empresas e empreendedores da região.",
+   "datInicio": "2027-01-01",
+   "datFim": "2027-01-31",
+   "desPeriodo": "Janeiro de 2027 (dia a definir)",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-edital-impulsiona",
+   "tipo": "EDITAL",
+   "desTitulo": "Divulgação do edital Impulsiona",
+   "desDescricao": "Apresentação on-line do edital para interessados da região.",
+   "datInicio": "2027-03-01",
+   "datFim": "2027-03-31",
+   "desPeriodo": "Março de 2027 (dia a definir)",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-edital-nascer",
+   "tipo": "EDITAL",
+   "desTitulo": "Divulgação do edital Nascer",
+   "desDescricao": "Apresentação on-line do programa de pré-incubação de ideias inovadoras da Fapesc e do Sebrae/SC.",
+   "datInicio": "2027-04-01",
+   "datFim": "2027-04-30",
+   "desPeriodo": "Abril de 2027 (dia a definir)",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-edital-mulheres-tec",
+   "tipo": "EDITAL",
+   "desTitulo": "Divulgação do edital Mulheres+Tec",
+   "desDescricao": "Apresentação on-line do edital da Fapesc para negócios inovadores liderados por mulheres.",
+   "datInicio": "2027-05-01",
+   "datFim": "2027-05-31",
+   "desPeriodo": "Maio de 2027 (dia a definir)",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-edital-startupsc-centelha",
+   "tipo": "EDITAL",
+   "desTitulo": "Divulgação do edital Startup SC e Centelha",
+   "desDescricao": "Apresentação on-line dos dois programas para quem quer criar ou acelerar uma startup.",
+   "datInicio": "2027-06-01",
+   "datFim": "2027-06-30",
+   "desPeriodo": "Junho de 2027 (dia a definir)",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-afiliados-embaixadores",
+   "tipo": "EVENTO",
+   "desTitulo": "Encontro on-line de afiliados e embaixadores",
+   "desDescricao": "Apresentação do Programa de Afiliados e do Programa Embaixadores: benefícios, modelo, inovação e o que o Pollen oferece.",
+   "datInicio": "2027-02-01",
+   "datFim": "2027-02-28",
+   "desPeriodo": "Fevereiro de 2027 (dia a definir)",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-mulher-brde",
+   "tipo": "EVENTO",
+   "desTitulo": "Evento em homenagem ao Dia da Mulher",
+   "desDescricao": "Encontro do Pollen com o BRDE em homenagem ao Dia da Mulher.",
+   "datInicio": "2027-03-11",
+   "datFim": "2027-03-11",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Pollen Parque e BRDE",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-talks-mar",
+   "tipo": "EVENTO",
+   "desTitulo": "Colmeia Talks com os PPGs",
+   "desDescricao": "Edição presencial e temática do Colmeia Talks com os programas de pós-graduação da Unochapecó.",
+   "datInicio": "2027-03-30",
+   "datFim": "2027-03-30",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-talks-jun",
+   "tipo": "EVENTO",
+   "desTitulo": "Colmeia Talks com os PPGs",
+   "desDescricao": "Edição presencial e temática do Colmeia Talks com os programas de pós-graduação da Unochapecó.",
+   "datInicio": "2027-06-01",
+   "datFim": "2027-06-30",
+   "desPeriodo": "Junho de 2027 (dia a definir)",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-talks-ago",
+   "tipo": "EVENTO",
+   "desTitulo": "Colmeia Talks com os PPGs",
+   "desDescricao": "Edição presencial e temática do Colmeia Talks com os programas de pós-graduação da Unochapecó.",
+   "datInicio": "2027-08-01",
+   "datFim": "2027-08-31",
+   "desPeriodo": "Agosto de 2027 (dia a definir)",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-talks-set",
+   "tipo": "EVENTO",
+   "desTitulo": "Colmeia Talks com os PPGs",
+   "desDescricao": "Edição presencial e temática do Colmeia Talks com os programas de pós-graduação da Unochapecó.",
+   "datInicio": "2027-09-01",
+   "datFim": "2027-09-30",
+   "desPeriodo": "Setembro de 2027 (dia a definir)",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-04-13",
+   "tipo": "EVENTO",
+   "desTitulo": "Evento Colmeia",
+   "desDescricao": "Encontro do Colmeia, programa de inovação aberta que conecta a universidade às empresas.",
+   "datInicio": "2027-04-13",
+   "datFim": "2027-04-13",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-06-08",
+   "tipo": "EVENTO",
+   "desTitulo": "Evento Colmeia",
+   "desDescricao": "Encontro do Colmeia, programa de inovação aberta que conecta a universidade às empresas.",
+   "datInicio": "2027-06-08",
+   "datFim": "2027-06-08",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-06-10",
+   "tipo": "EVENTO",
+   "desTitulo": "Evento Colmeia",
+   "desDescricao": "Encontro do Colmeia, programa de inovação aberta que conecta a universidade às empresas.",
+   "datInicio": "2027-06-10",
+   "datFim": "2027-06-10",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-06-15",
+   "tipo": "EVENTO",
+   "desTitulo": "Evento Colmeia",
+   "desDescricao": "Encontro do Colmeia, programa de inovação aberta que conecta a universidade às empresas.",
+   "datInicio": "2027-06-15",
+   "datFim": "2027-06-15",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-colmeia-05-25",
+   "tipo": "EVENTO",
+   "desTitulo": "Evento Colmeia",
+   "desDescricao": "Encontro do Colmeia, programa de inovação aberta que conecta a universidade às empresas. A data ainda pode mudar.",
+   "datInicio": "2027-05-25",
+   "datFim": "2027-05-25",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-seminario-pi",
+   "tipo": "EVENTO",
+   "desTitulo": "VI Seminário Sul-Brasileiro de Propriedade Intelectual",
+   "desDescricao": "Sexta edição do seminário sobre propriedade intelectual, inovação e transferência de tecnologia.",
+   "datInicio": "2027-04-29",
+   "datFim": "2027-04-29",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "NITT Unochapecó",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-pollen-week",
+   "tipo": "EVENTO",
+   "desTitulo": "Pollen Week 2027",
+   "desDescricao": "Semana de aniversário do Pollen Parque, com programação de inovação, empreendedorismo e conexão entre universidade, empresas e poder público.",
+   "datInicio": "2027-05-10",
+   "datFim": "2027-05-16",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "CONFIRMADO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-direito",
+   "tipo": "EVENTO",
+   "desTitulo": "Evento do curso de Direito",
+   "desDescricao": "Evento acadêmico do curso de Direito da Unochapecó.",
+   "datInicio": "2027-05-01",
+   "datFim": "2027-05-31",
+   "desPeriodo": "Maio de 2027 (dia a definir)",
+   "desLocal": "Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Unochapecó",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-obs-lts",
+   "tipo": "EVENTO",
+   "desTitulo": "Conheça o Observatório Pollen e o LTS",
+   "desDescricao": "Encontro on-line sobre os serviços do Observatório e do Laboratório de Tecnologias em Software (LTS).",
+   "datInicio": "2027-07-01",
+   "datFim": "2027-07-31",
+   "desPeriodo": "Julho de 2027 (dia a definir)",
+   "desLocal": "On-line",
+   "municipios": [],
+   "desOrganizador": "Pollen Parque",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-semana-inovacao",
+   "tipo": "EVENTO",
+   "desTitulo": "3ª Semana Municipal de Inovação e Empreendedorismo de Chapecó",
+   "desDescricao": "Programação das instituições do ecossistema de inovação de Chapecó.",
+   "datInicio": "2027-08-01",
+   "datFim": "2027-08-31",
+   "desPeriodo": "Agosto de 2027 (dia a definir)",
+   "desLocal": "Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Prefeitura de Chapecó, Sebrae/SC e ChapHub",
+   "desStatus": "PREVISTO",
+   "desUrl": "https://www.udesc.br/ceo/noticia/udesc_oeste_participa_do_planejamento_estrategico_do_chaphub_para_2027",
+   "desFonte": "Cronograma de atividades do Pollen 2027 e Udesc Oeste"
+  },
+  {
+   "id": "p-inova-oeste",
+   "tipo": "EVENTO",
+   "desTitulo": "Inova Oeste 2027",
+   "desDescricao": "Evento de pós-graduação e inovação que reúne academia, empresas e setor público.",
+   "datInicio": "2027-08-01",
+   "datFim": "2027-08-31",
+   "desPeriodo": "Agosto de 2027 (dia a definir)",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Unochapecó",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-startup-summit",
+   "tipo": "EVENTO",
+   "desTitulo": "Startup Summit 2027",
+   "desDescricao": "Um dos principais encontros de startups do país, para fundadores, investidores, empresas, governo e ambientes de inovação.",
+   "datInicio": "2027-08-25",
+   "datFim": "2027-08-27",
+   "desLocal": "CentroSul, Florianópolis",
+   "municipios": [],
+   "desOrganizador": "Sebrae Startups e Acate",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://www.startupsummit.com.br/pt",
+   "desFonte": "Site oficial e Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-sensibilizacao-pi",
+   "tipo": "EVENTO",
+   "desTitulo": "Sensibilização em propriedade intelectual",
+   "desDescricao": "Atividade com estudantes de Biomedicina, Farmácia e Ciências Biológicas.",
+   "datInicio": "2027-09-01",
+   "datFim": "2027-09-30",
+   "desPeriodo": "Setembro de 2027 (dia a definir)",
+   "desLocal": "Unochapecó, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "NITT Unochapecó",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-efapi",
+   "tipo": "EVENTO",
+   "desTitulo": "Efapi do Brasil 2027",
+   "desDescricao": "Feira multissetorial de Chapecó. Uma nova edição da feira de inovação Desbravalley está prevista no contexto da Efapi.",
+   "datInicio": "2027-10-01",
+   "datFim": "2027-10-31",
+   "desPeriodo": "Outubro de 2027 (dia a definir)",
+   "desLocal": "Parque de Exposições Dr. Valmor Ernesto Lunardi, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Prefeitura de Chapecó",
+   "desStatus": "PREVISTO",
+   "desUrl": "https://pollenparque.com.br/noticias/chaphub-avanca-no-planejamento-estrategico-de-2027/",
+   "desFonte": "Cronograma de atividades do Pollen 2027 e ChapHub"
+  },
+  {
+   "id": "p-colmeia-encerramento",
+   "tipo": "EVENTO",
+   "desTitulo": "Encerramento do Programa Colmeia",
+   "desDescricao": "Evento de fechamento do ano do Colmeia, com palestrante convidado.",
+   "datInicio": "2027-11-01",
+   "datFim": "2027-11-30",
+   "desPeriodo": "Novembro de 2027 (dia a definir)",
+   "desLocal": "Pollen Parque, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Programa Colmeia",
+   "desStatus": "PREVISTO",
+   "desFonte": "Cronograma de atividades do Pollen 2027"
+  },
+  {
+   "id": "p-itaipu-rural-show",
+   "tipo": "EVENTO",
+   "desTitulo": "28º Itaipu Rural Show",
+   "desDescricao": "Feira de tecnologia e difusão de conhecimento para o agronegócio, com foco em inteligência artificial e inovação.",
+   "datInicio": "2027-02-17",
+   "datFim": "2027-02-20",
+   "desLocal": "Parque de Difusão de Tecnologias da Cooperitaipu, Pinhalzinho",
+   "municipios": [
+    "Pinhalzinho"
+   ],
+   "desOrganizador": "Cooperitaipu",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://itaipururalshow.com.br/",
+   "desFonte": "Site oficial"
+  },
+  {
+   "id": "p-fematech",
+   "tipo": "EVENTO",
+   "desTitulo": "Fematech 2027",
+   "desDescricao": "Feira da indústria eletrometalmecânica do Oeste, com foco em inovação industrial. O lançamento foi no Pollen Parque.",
+   "datInicio": "2027-03-01",
+   "datFim": "2027-03-31",
+   "desPeriodo": "Março de 2027 (dia a definir)",
+   "desLocal": "Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Simec",
+   "desStatus": "PREVISTO",
+   "desUrl": "https://pollenparque.com.br/noticias/pollen-parque-sedia-lancamento-oficial-da-fematech-2027-em-chapeco/",
+   "desFonte": "Pollen Parque e Chapecó FM"
+  },
+  {
+   "id": "p-sbsa",
+   "tipo": "EVENTO",
+   "desTitulo": "27º Simpósio Brasil Sul de Avicultura e 18ª Poultry Fair",
+   "desDescricao": "Encontro técnico e científico da cadeia avícola, com pesquisadores e empresas de tecnologia.",
+   "datInicio": "2027-04-06",
+   "datFim": "2027-04-08",
+   "desLocal": "Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Nucleovet",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://opresenterural.com.br/nucleovet-encerra-ano-de-recordes-e-anuncia-calendario-de-simposios-para-2027/",
+   "desFonte": "O Presente Rural"
+  },
+  {
+   "id": "p-uvb",
+   "tipo": "EVENTO",
+   "desTitulo": "Encontro Nacional de Gestores e Legislativos Municipais",
+   "desDescricao": "Encontro sobre gestão pública, fortalecimento do Legislativo e desenvolvimento municipal, para prefeitos, vereadores, secretários e servidores.",
+   "datInicio": "2027-07-13",
+   "datFim": "2027-07-16",
+   "desLocal": "Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "UVB Poder Municipal e Plenária Assessoria",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://uvbbrasil.com.br/encontro-nacional-de-gestores-e-legislativos-municipais-de-13-a-16-de-julho-de-2027-chapeco-sc/",
+   "desFonte": "UVB Brasil"
+  },
+  {
+   "id": "p-sbss",
+   "tipo": "EVENTO",
+   "desTitulo": "19º Simpósio Brasil Sul de Suinocultura e 18ª Pig Fair",
+   "desDescricao": "Encontro técnico e científico da suinocultura, com pesquisadores e empresas de tecnologia.",
+   "datInicio": "2027-08-10",
+   "datFim": "2027-08-12",
+   "desLocal": "Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Nucleovet",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://opresenterural.com.br/nucleovet-encerra-ano-de-recordes-e-anuncia-calendario-de-simposios-para-2027/",
+   "desFonte": "O Presente Rural"
+  },
+  {
+   "id": "p-mercoagro-lacteos",
+   "tipo": "EVENTO",
+   "desTitulo": "Mercoagro Lácteos 2027",
+   "desDescricao": "Feira internacional da industrialização do leite, com foco em tecnologia, inovação e negócios.",
+   "datInicio": "2027-09-14",
+   "datFim": "2027-09-16",
+   "desLocal": "Parque da Efapi, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "ACIC Chapecó",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://pollenparque.com.br/noticias/mercoagro-lacteos-e-lancada-em-chapeco-e-conecta-industria-tecnologia-e-oportunidades-para-a-cadeia-do-leite/",
+   "desFonte": "Pollen Parque"
+  },
+  {
+   "id": "p-sbsbl",
+   "tipo": "EVENTO",
+   "desTitulo": "16º Simpósio Brasil Sul de Bovinocultura de Leite e Formuleite",
+   "desDescricao": "Simpósio técnico e científico da cadeia do leite. O Formuleite, simpósio internacional sobre dietas para gado de leite, é no dia 7.",
+   "datInicio": "2027-10-05",
+   "datFim": "2027-10-07",
+   "desLocal": "Centro de Cultura e Eventos Plínio Arlindo de Nês, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Nucleovet",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://www.conectandosc.com.br/post/chapec%C3%B3-sediar%C3%A1-em-2027-o-formuleite",
+   "desFonte": "Conectando SC"
+  },
+  {
+   "id": "p-facta-suinos",
+   "tipo": "EVENTO",
+   "desTitulo": "Simpósio sobre Produção de Suínos",
+   "desDescricao": "Simpósio técnico e científico que encerra a agenda 2027 da Facta.",
+   "datInicio": "2027-11-10",
+   "datFim": "2027-11-11",
+   "desLocal": "Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Facta",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://feedfood.com.br/facta-registra-24-mil-participacoes-em-eventos-e-projeta-expansao-em-2027/",
+   "desFonte": "Feed&Food"
+  },
+  {
+   "id": "p-neuro-onco",
+   "tipo": "EVENTO",
+   "desTitulo": "III Simpósio de Neuro-Oncologia",
+   "desDescricao": "Simpósio científico da área da saúde, com inscrições abertas.",
+   "datInicio": "2027-03-11",
+   "datFim": "2027-03-13",
+   "desLocal": "Centro de Cultura e Eventos Plínio Arlindo de Nês, Chapecó",
+   "municipios": [
+    "Chapecó"
+   ],
+   "desOrganizador": "Anoosc",
+   "desStatus": "CONFIRMADO",
+   "desUrl": "https://simposioneurooncochapeco.com/",
+   "desFonte": "Site oficial"
+  }
+ ]
+}
