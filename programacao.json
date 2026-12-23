@@ -91,22 +91,6 @@
    "desFonte": "Plano de Ação 2026-2027"
   },
   {
-   "id": "p-innovation-camp-pinhalzinho",
-   "tipo": "EVENTO",
-   "desTitulo": "Innovation Camp em Pinhalzinho",
-   "desDescricao": "Imersão para gerar a primeira carteira de projetos de pré-incubação do centro de inovação de Pinhalzinho (mínimo de 3 projetos).",
-   "datInicio": "2027-01-01",
-   "datFim": "2027-06-30",
-   "desPeriodo": "1º semestre de 2027",
-   "desLocal": "Pinhalzinho",
-   "municipios": [
-    "Pinhalzinho"
-   ],
-   "desOrganizador": "INCTECh e Programa Embaixadores",
-   "desStatus": "PREVISTO",
-   "desFonte": "Plano de Ação 2026-2027"
-  },
-  {
    "id": "p-circuito-amosc",
    "tipo": "PROGRAMA",
    "desTitulo": "Circuito de Palestras de Inovação AMOSC",
