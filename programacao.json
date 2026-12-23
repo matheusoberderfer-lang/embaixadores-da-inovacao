@@ -1,6 +1,6 @@
 {
  "ano": 2027,
- "atualizadoEm": "2026-12-22",
+ "atualizadoEm": "2026-12-23",
  "fontes": [
   "Agenda do Pollen 2027 (planilhas mensais de reservas, Drive)",
   "Controle de Eventos do Pollen (Drive)",
@@ -500,22 +500,6 @@
    ],
    "desOrganizador": "Pollen Parque",
    "desStatus": "CONFIRMADO",
-   "desFonte": "Cronograma de atividades do Pollen 2027"
-  },
-  {
-   "id": "p-direito",
-   "tipo": "EVENTO",
-   "desTitulo": "Evento do curso de Direito",
-   "desDescricao": "Evento acadêmico do curso de Direito da Unochapecó.",
-   "datInicio": "2027-05-01",
-   "datFim": "2027-05-31",
-   "desPeriodo": "Maio de 2027 (dia a definir)",
-   "desLocal": "Chapecó",
-   "municipios": [
-    "Chapecó"
-   ],
-   "desOrganizador": "Unochapecó",
-   "desStatus": "PREVISTO",
    "desFonte": "Cronograma de atividades do Pollen 2027"
   },
   {
